@@ -1,1 +1,2317 @@
-Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 6 |  Actual : 7.0Predicted : 9 |  Actual : 6.0Predicted : 8 |  Actual : 6.0Predicted : 10 |  Actual : 12.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 4.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 3.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 2.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 6.0Predicted : 7 |  Actual : 5.0Predicted : 6 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 4.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 6 |  Actual : 7.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 6 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 7.0Predicted : 0 |  Actual : 5.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 7.0Predicted : 6 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 5 |  Actual : 6.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 10 |  Actual : 12.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 5 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 5.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 10 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 5.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 6 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 10 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 4.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 4 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 12.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 5.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 4 |  Actual : 2.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 6 |  Actual : 4.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 6.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 6 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 6 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 2.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 5 |  Actual : 4.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 12.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 6.0Predicted : 6 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 10 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 6 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 2.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 9.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 5.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 5 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 6 |  Actual : 9.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 7.0Predicted : 5 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 5 |  Actual : 5.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 6.0Predicted : 5 |  Actual : 6.0Predicted : 5 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 10 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 5 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 10 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 5.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 2.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 5.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 12.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 9.0Predicted : 6 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 6 |  Actual : 12.0Predicted : 5 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 6 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 4.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 6 |  Actual : 6.0Predicted : 7 |  Actual : 8.0Predicted : 6 |  Actual : 12.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 6 |  Actual : 2.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 6 |  Actual : 5.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 4 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 5 |  Actual : 4.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 10 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 7.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 2.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 6 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 12.0Predicted : 6 |  Actual : 12.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 7 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 4.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 7 |  Actual : 9.0Predicted : 6 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 4 |  Actual : 4.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 10 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 11.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 12.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 5.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 6.0Predicted : 6 |  Actual : 9.0Predicted : 6 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 6.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 12.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 6 |  Actual : 6.0Predicted : 7 |  Actual : 4.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 5 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 10 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 5.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 5 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 7 |  Actual : 10.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 6 |  Actual : 6.0Predicted : 9 |  Actual : 9.0Predicted : 6 |  Actual : 6.0Predicted : 7 |  Actual : 4.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 6.0Predicted : 9 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 6 |  Actual : 2.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 4.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 5.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 5 |  Actual : 2.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 7.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 11.0Predicted : 8 |  Actual : 6.0Predicted : 7 |  Actual : 5.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 5 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 5.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 9 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 6.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 7.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 7 |  Actual : 6.0Predicted : 9 |  Actual : 10.0Predicted : 6 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 11.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 6 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 7.0Predicted : 6 |  Actual : 11.0Predicted : 8 |  Actual : 8.0Predicted : 7 |  Actual : 7.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 6.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 11.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 6.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 9.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 10.0Predicted : 7 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 12.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 12.0Predicted : 9 |  Actual : 8.0Predicted : 7 |  Actual : 5.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 7 |  Actual : 8.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 8.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 9.0Predicted : 8 |  Actual : 11.0Predicted : 6 |  Actual : 5.0Predicted : 9 |  Actual : 10.0Predicted : 8 |  Actual : 9.0Predicted : 9 |  Actual : 10.0Predicted : 9 |  Actual : 8.0Predicted : 8 |  Actual : 8.0Predicted : 8 |  Actual : 7.0Predicted : 8 |  Actual : 8.0Predicted : 5 |  Actual : 2.0Predicted : 8 |  Actual : 7.0MSE : 2.03755605381RMSE : 1.42742987702QWK : 0.333520179372
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 4.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 3.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 2.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 9 |  Actual : 6.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 6 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 4.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 0 |  Actual : 5.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 5 |  Actual : 6.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 8.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 5.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 9.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 12.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 4 |  Actual : 6.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 5.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 2.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 7.0
+Predicted : 6 |  Actual : 4.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 4.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 12.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 2.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 5 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 11.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 5 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 5 |  Actual : 5.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 5 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 5 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 4.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 5 |  Actual : 8.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 6 |  Actual : 4.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 5 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 4.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 4.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 4 |  Actual : 4.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 4.0
+Predicted : 6 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 8.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 8.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 9.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 9 |  Actual : 5.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 12.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 9.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 9 |  Actual : 9.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 5.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 6 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 4.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 2.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 4.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 5.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 6 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 10.0
+Predicted : 6 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 4 |  Actual : 8.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 5.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 9 |  Actual : 9.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 6.0
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 6 |  Actual : 6.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 6 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 11.0
+Predicted : 6 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 7 |  Actual : 11.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 7.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 6.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 6.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 9 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 10.0
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 12.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 8 |  Actual : 10.0
+Predicted : 7 |  Actual : 8.0
+Predicted : 9 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 7 |  Actual : 9.0
+Predicted : 8 |  Actual : 11.0
+Predicted : 7 |  Actual : 5.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 9.0
+Predicted : 8 |  Actual : 10.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 8.0
+Predicted : 8 |  Actual : 7.0
+Predicted : 8 |  Actual : 8.0
+  |  Correct Prediction ! --
+Predicted : 7 |  Actual : 2.0
+Predicted : 8 |  Actual : 7.0
+MSE : 2.73598654709
+RMSE : 1.65408178367
+QWK : 0.29764573991
